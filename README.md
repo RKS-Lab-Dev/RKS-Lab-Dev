@@ -43,7 +43,7 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=00D9FF&label=PROFILE+VISITORS"/>
+  <img src="https://komarev.com/ghpvc/?username=RHODE&style=flat-square&color=00D9FF&label=PROFILE+VISITORS"/>
 </p>
 
 </div>
