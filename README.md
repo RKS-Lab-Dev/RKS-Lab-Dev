@@ -63,6 +63,59 @@ My objective is to understand technology from both perspectives: how to engineer
 
 I am driven by curiosity, continuous learning, technical excellence, and the belief that security should be an integral part of every software development lifecycle.
 
+<a href="https://www.linkedin.com/in/rhodespaakh/scratch"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+## Knowledge & Skills
+
+<div align="center">
+
+  <!-- Cybersecurity Tools -->
+  <img src="https://img.shields.io/badge/Burp_Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=2596CD" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=4EAA25" alt="Nmap" />
+
+  <!-- Programming & Scripting -->
+  <img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash" />
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-000000?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" />
+  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=239120" alt="C#" />
+  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=powershell&logoColor=5391FE" alt="PowerShell" />
+
+  <!-- Web Development -->
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
+
+  <!-- Operating Systems -->
+  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/Debian-000000?style=for-the-badge&logo=debian&logoColor=D70A53" alt="Debian" />
+  <img src="https://img.shields.io/badge/Ubuntu-000000?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu" />
+  <img src="https://img.shields.io/badge/Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Parrot_OS-000000?style=for-the-badge&logo=parrotsecurity&logoColor=15E0ED" alt="Parrot OS" />
+  <img src="https://img.shields.io/badge/BlackArch-000000?style=for-the-badge&logo=archlinux&logoColor=1793D1" alt="BlackArch" />
+
+  <!-- Development Tools -->
+  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
+
+  <!-- Database -->
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="SQL" />
+
+  <!-- Cloud Platforms -->
+  <img src="https://img.shields.io/badge/AWS_Cloud-000000?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Cloud" />
+  <img src="https://img.shields.io/badge/Azure_Cloud-000000?style=for-the-badge&logo=microsoftazure&logoColor=0078D4" alt="Azure Cloud" />
+
+  <!-- Security Framework -->
+  <img src="https://img.shields.io/badge/Cobalt_Strike-000000?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Cobalt Strike" />
+
+</div>
+
 ### Professional Identity
 
 | Category | Description |
@@ -589,5 +642,4 @@ I welcome opportunities for technical discussions, knowledge sharing, open-sourc
 <!-- ============================================================
      END OF RHODE PROFILE README
      ============================================================ -->
-
 
