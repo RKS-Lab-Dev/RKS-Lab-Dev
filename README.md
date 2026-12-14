@@ -41,7 +41,9 @@ I believe that building great software means more than making applications work 
 
 ## 🛡️ Core Expertise
 
-\<table> \<tr> \<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
 ### 💻 Software Development
 
@@ -54,7 +56,8 @@ I believe that building great software means more than making applications work 
 - Application Integration
 - Secure Coding Practices
 
-\</td> \<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 ### 🔐 Cybersecurity
 
@@ -73,8 +76,6 @@ I believe that building great software means more than making applications work 
 
 ## ⚙️ Technology & Development Areas
 
-My technology interests cover the following areas:
-
 | Domain         | Focus                                           |
 | -------------- | ----------------------------------------------- |
 | Frontend       | User interfaces and responsive web applications |
@@ -87,12 +88,10 @@ My technology interests cover the following areas:
 
 ### 🧰 Technology Stack
 
-Add the technologies you actively use to this section. The following is a starting point, not a claim that you have mastered every tool.
-
-\<!-- Replace or remove technologies that you do not use. -->
+\<!-- Remove technologies you do not actively use. -->
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,php,mysql,postgres,docker,linux,git,github,vscode&perline=8](https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,php,mysql,postgres,docker,linux,git,github,vscode\&perline=8)" alt="Technology icons"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,php,mysql,postgres,docker,linux,git,github,vscode&perline=8](https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,php,mysql,postgres,docker,linux,git,github,vscode\&perline=8)" alt="Technology Stack"/>
 \</p>
 
 ---
@@ -123,17 +122,15 @@ Areas of interest include:
 
 Explore my repositories and development work:
 
-\<p align="center">   \<a href="[https://github.com/RKS-Lab-Dev?tab=repositories](https://github.com/RKS-Lab-Dev?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore repositories"/>   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/RKS-Lab-Dev?tab=repositories](https://github.com/RKS-Lab-Dev?tab=repositories)">     \<img src="[https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore repositories"/>   \</a> \</p>
 
-### Selected Work
+\<!-- Replace these examples with your real projects and repository URLs. -->
 
-\<!-- Replace these examples with your actual projects. -->
-
-| Project    | Description                                              | Repository                                                      |
-| ---------- | -------------------------------------------------------- | --------------------------------------------------------------- |
-| Project 01 | Add your Full-Stack application description              | [View project](https://github.com/RKS-Lab-Dev?tab=repositories) |
-| Project 02 | Add your cybersecurity project description               | [View project](https://github.com/RKS-Lab-Dev?tab=repositories) |
-| Project 03 | Add your API or software engineering project description | [View project](https://github.com/RKS-Lab-Dev?tab=repositories) |
+| Project    | Description                         | Repository                                                           |
+| ---------- | ----------------------------------- | -------------------------------------------------------------------- |
+| Project 01 | Full-Stack application              | [View repositories](https://github.com/RKS-Lab-Dev?tab=repositories) |
+| Project 02 | Cybersecurity project               | [View repositories](https://github.com/RKS-Lab-Dev?tab=repositories) |
+| Project 03 | API or software engineering project | [View repositories](https://github.com/RKS-Lab-Dev?tab=repositories) |
 
 ---
 
@@ -141,13 +138,13 @@ Explore my repositories and development work:
 
 \<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=RKS-Lab-Dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=RKS-Lab-Dev\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub statistics"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=RKS-Lab-Dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=RKS-Lab-Dev\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics"/>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=RKS-Lab-Dev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=RKS-Lab-Dev\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=RKS-Lab-Dev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=RKS-Lab-Dev\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/>
 
 \<br/>\<br/>
 
-\<img src="[https://streak-stats.demolab.com?user=RKS-Lab-Dev&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=RKS-Lab-Dev\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/>
+\<img src="[https://streak-stats.demolab.com?user=RKS-Lab-Dev&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=RKS-Lab-Dev\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
 
 \</div>
 
@@ -189,9 +186,9 @@ I'm particularly interested in:
 
 \<a href="[https://github.com/RKS-Lab-Dev](https://github.com/RKS-Lab-Dev)">   \<img src="[https://img.shields.io/badge/GitHub-RKS--Lab--Dev-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-RKS--Lab--Dev-181717?style=for-the-badge\&logo=github)" alt="GitHub"/> \</a>
 
-\<a href="[https://github.com/sponsors/RKS-Lab-Dev](https://github.com/sponsors/RKS-Lab-Dev)">   \<img src="[https://img.shields.io/badge/Sponsor-My%20Work-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white](https://img.shields.io/badge/Sponsor-My%20Work-EA4AAA?style=for-the-badge\&logo=githubsponsors\&logoColor=white)" alt="Sponsor"/> \</a>
+\<a href="[https://github.com/sponsors/RKS-Lab-Dev](https://github.com/sponsors/RKS-Lab-Dev)">   \<img src="[https://img.shields.io/badge/Sponsor-My_Work-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white](https://img.shields.io/badge/Sponsor-My_Work-EA4AAA?style=for-the-badge\&logo=githubsponsors\&logoColor=white)" alt="Sponsor"/> \</a>
 
-\<!-- Add your LinkedIn URL when ready. -->
+\<!-- Add your LinkedIn URL below when ready. -->
 
 \<!-- \<a href="YOUR_LINKEDIN_URL">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/> \</a> -->
 
