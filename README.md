@@ -62,7 +62,7 @@ My objective is to understand technology from both perspectives: how to engineer
 
 I am driven by curiosity, continuous learning, technical excellence, and the belief that security should be an integral part of every software development lifecycle.
 
-<a href="https://www.linkedin.com/in/rhodespaakh/scratch"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/rhodespaakh/scratch/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 ## Knowledge & Skills
 
