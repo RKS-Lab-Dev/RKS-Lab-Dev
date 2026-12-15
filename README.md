@@ -76,15 +76,20 @@ but **secure by design**.
 <img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark" />
 <img src="https://img.shields.io/badge/Nessus-000000?style=for-the-badge&logo=tenable&logoColor=00A88F" alt="Nessus" />
 <img src="https://img.shields.io/badge/Kali%20Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/Cobalt_Strike-000000?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Cobalt Strike" />
+<img src="https://img.shields.io/badge/SOC-000000?style=for-the-badge&logo=shield&logoColor=FF6633" alt="Security Operations Center" />
+<img src="https://img.shields.io/badge/SIEM-000000?style=for-the-badge&logo=elastic&logoColor=00A9E0" alt="SIEM" /> 
+
  
 </p>
 
--   Penetration Testing and Vulnerability Assessment
--   Security Auditing and Threat Modeling
--   Secure Code Review and Vulnerability Remediation
--   OWASP Top 10 and Web Application Security
--   API Security, Authentication, and Authorization
--   Network Security and Traffic Analysis
+- **Penetration Testing:** Vulnerability Assessment, Security Testing
+- **Application Security:** OWASP Top 10, Secure Code Review, API Security
+- **Security Operations (SOC):** Security Monitoring, Alert Triage, Incident Response
+- **SIEM & Threat Detection:** Log Analysis, Event Correlation, Security Alert Investigation
+- **Network Security:** Nmap, Wireshark, Network Traffic Analysis
+- **Security Tools:** Burp Suite, Metasploit, Nessus, Kali Linux, Cobalt Strike
+ 
 
 ### ☁️ DevOps, Cloud & Infrastructure
 
