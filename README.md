@@ -1,226 +1,229 @@
-&#x20;
 <div align="center">
 
-# RHODE
+# Hi, I'm a Full-Stack Developer & IT Security Engineer 👋
 
-### RKS-Lab-Dev
+### Securing Applications through Vulnerability Analysis & Ethical Hacking
 
-**FULL-STACK DEVELOPER | IT SECURITY ENGINEER**
+Building scalable software. Finding weaknesses before attackers do.
 
-*Building secure applications. Engineering reliable systems. Exploring cybersecurity.*
+Bridging software engineering and offensive security with a security-first mindset.
 
+<p>
+  <img src="https://img.shields.io/badge/Focus-Secure%20Software%20Engineering-000000?style=for-the-badge&logo=github&logoColor=white" alt="Secure Software Engineering" />
+  <img src="https://img.shields.io/badge/Security-Ethical%20Hacking-000000?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Ethical Hacking" />
+  <img src="https://img.shields.io/badge/Approach-DevSecOps-000000?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="DevSecOps" />
+</p>
 
 </div>
 
----
+------------------------------------------------------------------------
 
 ## 👨‍💻 About Me
 
-Hello, I'm **Rhode**, a software and technology enthusiast focused on Full-Stack Development and IT Security Engineering.
+I'm a **Full-Stack Developer and IT Security Engineer** passionate about
+creating robust applications and helping make them resilient against
+real-world threats.
 
-I am interested in building applications, understanding how systems work, and exploring how software can be made more secure, reliable, and resilient.
+My work brings together end-to-end software development, vulnerability
+analysis, and ethical hacking. I aim to integrate security throughout
+the software development lifecycle---from architecture and
+implementation to testing, deployment, and maintenance.
 
-My approach brings together software engineering, application security, vulnerability analysis, and ethical hacking.
+I enjoy translating technical security findings into practical
+improvements that development teams can implement. My goal is to help
+build software that is not only functional, scalable, and maintainable,
+but **secure by design**.
 
-**My professional focus:**
+-   🔐 Security-minded software development and secure coding
+-   🧪 Vulnerability assessment and authorized security testing
+-   🛡️ Web application and API security
+-   ⚙️ DevOps, CI/CD, and cloud technologies
+-   💻 Full-stack development and automation
 
-- Full-Stack Application Development
-- Backend Engineering and Database Solutions
-- Application Security
-- Vulnerability Analysis
-- Ethical Hacking and Authorized Security Testing
-- Secure Software Development
-- Linux and IT Infrastructure
+## 🧰 Technical Skills
 
-> My philosophy: Build with purpose. Test with precision. Secure by design.
+### 💻 Software Engineering & Development 
 
----
 
-## 🛠️ Technical Skills & Interests
+<p align="left">   
+ <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />   
+ <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />   
+ <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />   
+ <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />   
+ <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=239120" alt="C#" />   
+ <img src="https://img.shields.io/badge/.NET-000000?style=for-the-badge&logo=dotnet&logoColor=512BD4" alt=".NET" />   
+ <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />   
+ <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />   
+ <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />   
+ <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" /> 
+</p>
+
+-   Frontend Development
+-   Backend Development
+-   Software Engineering
+-   Software Architecture
+-   API Development & Integration
+-   Software Testing & Quality Assurance
+
+### 🔐 Cybersecurity & Application Security
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/Burp%20Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=FFFFFF" alt="OWASP" />
+<img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=2596CD" alt="Metasploit" />
+<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=4EAA25" alt="Nmap" />
+<img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark" />
+<img src="https://img.shields.io/badge/Nessus-000000?style=for-the-badge&logo=tenable&logoColor=00A88F" alt="Nessus" />
+<img src="https://img.shields.io/badge/Kali%20Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux" />
+ 
+</p>
+
+-   Penetration Testing and Vulnerability Assessment
+-   Security Auditing and Threat Modeling
+-   Secure Code Review and Vulnerability Remediation
+-   OWASP Top 10 and Web Application Security
+-   API Security, Authentication, and Authorization
+-   Network Security and Traffic Analysis
+
+### ☁️ DevOps, Cloud & Infrastructure
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-000000?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-000000?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS" />
+<img src="https://img.shields.io/badge/Microsoft%20Azure-000000?style=for-the-badge&logo=microsoftazure&logoColor=0078D4" alt="Microsoft Azure" />
+<img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=powershell&logoColor=5391FE" alt="PowerShell" />
+<img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash" />
+
+</p>
+
+
+-   Docker and Kubernetes
+-   Git, GitHub Actions, and CI/CD
+-   Microsoft Azure and AWS
+-   DevSecOps and Secure SDLC
+-   PowerShell, Bash, and Python automation
+
+### 🗄️ Databases & Data Management
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
+<img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-000000?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927" alt="Microsoft SQL Server" />
+ 
+</p>
+
+-   Database Design & Modeling
+-   SQL & Database Management
+-   Database Integration & ORM
+-   Data Security & Access Control
+-   Backup, Recovery & Data Integrity
+
+## 📊 Source Code Overview
+
+### 📈 Codebase Statistics
 
 <table>
-<tr>
-<td width="50%" valign="top">
+  <thead>
+    <tr>
+      <th align="left">Metric</th>
+      <th align="right">Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Lines of Code</td>
+      <td align="right"><strong>2,193,783</strong></td>
+    </tr>
+    <tr>
+      <td>Files</td>
+      <td align="right"><strong>6,953</strong></td>
+    </tr>
+  </tbody>
+</table>
 
-### 💻 Software Engineering
+### 💻 Main Programming Languages
 
+<table>
+  <thead>
+    <tr>
+      <th align="left">Language</th>
+      <th align="right">Lines of Code</th>
+      <th align="right">Reported Percentage</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C#</td>
+      <td align="right">674,522</td>
+      <td align="right">41.5%</td>
+    </tr>
+    <tr>
+      <td>Python</td>
+      <td align="right">453,907</td>
+      <td align="right">38.9%</td>
+    </tr>
+    <tr>
+      <td>Java</td>
+      <td align="right">379,471</td>
+      <td align="right">33.9%</td>
+    </tr>
+    <tr>
+      <td>SQL</td>
+      <td align="right">305,090</td>
+      <td align="right">29.3%</td>
+    </tr>
+    <tr>
+      <td>JavaScript / TypeScript</td>
+      <td align="right">207,052</td>
+      <td align="right">21.7%</td>
+    </tr>
+    <tr>
+      <td>C / C++</td>
+      <td align="right">173,741</td>
+      <td align="right">19.7%</td>
+    </tr>
+  </tbody>
+</table>
 
-- Full-Stack Development
-- Frontend Development
-- Backend Development
-- C# and .NET Development
-- HTML5 and CSS3
-- Database Development
-- API Design and Integration
-- Git and GitHub
+*Language percentages are reproduced as supplied in the source statistics. They are not normalized shares of total lines of code.*
 
-</td> 
-<td width="50%" valign="top">
+> **Automation:** Source-code statistics are intended to be updated automatically via GitHub Actions.
 
-### 🔐 Cybersecurity
+## 🤝 Let's Connect
 
-- Application Security
-- Vulnerability Assessment
-- Ethical Hacking
-- Web Security
-- Secure Authentication
-- Access Control
-- Network Security
-- Security-First Development
+I'm interested in connecting with software engineers, cybersecurity
+professionals, technology leaders, and teams working to build secure and
+resilient digital products.
 
-</td> </tr> </table>
- 
-## Technology Ecosystem
+I'm always open to exchanging knowledge, exploring challenging problems,
+and collaborating on projects across software engineering, application
+security, vulnerability analysis, and DevSecOps.
 
-<div align="center">
+**Let's build software that is powerful, scalable, and secure by
+design.**
 
-  <!-- Cybersecurity Tools -->
-  <img src="https://img.shields.io/badge/Burp_Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=2596CD" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=4EAA25" alt="Nmap" />
-
-  <!-- Programming & Scripting -->
-  <img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash" />
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Go-000000?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" />
-  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=239120" alt="C#" />
-  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=powershell&logoColor=5391FE" alt="PowerShell" />
-
-  <!-- Web Development -->
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
-
-  <!-- Operating Systems -->
-  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
-  <img src="https://img.shields.io/badge/Debian-000000?style=for-the-badge&logo=debian&logoColor=D70A53" alt="Debian" />
-  <img src="https://img.shields.io/badge/Ubuntu-000000?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Parrot_OS-000000?style=for-the-badge&logo=parrotsecurity&logoColor=15E0ED" alt="Parrot OS" />
-  <img src="https://img.shields.io/badge/BlackArch-000000?style=for-the-badge&logo=archlinux&logoColor=1793D1" alt="BlackArch" />
-
-  <!-- Development Tools -->
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-  <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
-
-  <!-- Database -->
-  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="SQL" />
-
-  <!-- Cloud Platforms -->
-  <img src="https://img.shields.io/badge/AWS_Cloud-000000?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Cloud" />
-  <img src="https://img.shields.io/badge/Azure_Cloud-000000?style=for-the-badge&logo=microsoftazure&logoColor=0078D4" alt="Azure Cloud" />
-
-  <!-- Security Framework -->
-  <img src="https://img.shields.io/badge/Cobalt_Strike-000000?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Cobalt Strike" />
-
-</div>
-
-
-*This is a starting list based on the technologies represented in my public projects and profile. I will continue expanding it as I publish more work.*
-
----
-
-## 🚀 Featured Projects
-
-Here are some of my public repositories and development work.
-
-### 1. User Database Registration
-
-A C# project repository containing a Visual Studio solution.
-
-**Focus:** C# development and database-related application work.
-
-### 2. BookStore Project
-
-A project repository identified as BookStoreProject.
-
-**Focus:** Software application development.
-
-### 3. Gituto – Git & GitHub Tutorial
-
-A learning resource about Git and GitHub, built with HTML and CSS.
-
-**Focus:** Web development and version-control education.
-
----
-
-## 🔒 Cybersecurity Interests
-
-Security is an important part of my software engineering interests.
-
-I am particularly interested in:
-
-- Web Application Security
-- Vulnerability Identification and Analysis
-- Secure Coding Practices
-- Authentication and Authorization
-- API Security
-- Security Testing
-- Linux Security
-- Defensive Security Engineering
-
-I value responsible security research and authorized testing, with a focus on understanding vulnerabilities and improving system resilience.
-
----
-
-## 📈 GitHub Activity
+------------------------------------------------------------------------
 
 <div align="center">
 
-<img height="170" src="[https://github-readme-stats.vercel.app/api?username=RKS-Lab-Dev&show_icons=true&theme=tokyonight&hide_border=true] (https://github-readme-stats.vercel.app/api?username=RKS-Lab-Dev\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub statistics"/>
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=RKS-Lab-Dev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=RKS-Lab-Dev\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages"/>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-</div>
-
----
-
-## 🎯 Current Goals
-
-- Develop practical Full-Stack applications.
-- Improve software architecture and engineering practices.
-- Strengthen application security knowledge.
-- Explore vulnerability assessment methodologies.
-- Build projects combining development and cybersecurity.
-- Contribute to open-source projects.
-- Share technical knowledge and learning resources.
-
----
-
-## 🤝 Collaboration
-
-I'm interested in connecting with:
-
-- Full-Stack Developers
-- Software Engineers
-- Cybersecurity Professionals
-- Ethical Hacking Enthusiasts
-- Open-Source Contributors
-- Technology Innovators
-
-I'm open to meaningful technical discussions, knowledge sharing, and collaborative development opportunities.
-
----
-
-## 📬 Let's Connect
-
-<div align="center">
-
-
-
-
-
-
-
-
-
-
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
@@ -228,14 +231,28 @@ I'm open to meaningful technical discussions, knowledge sharing, and collaborati
 
 <div align="center">
 
-### CODE WITH PURPOSE.
+### THINK LIKE AN ENGINEER.
+### BUILD LIKE AN INNOVATOR.
+### TEST LIKE A SECURITY RESEARCHER.
+### PROTECT LIKE A DEFENDER.
 
-### SECURE WITH INTELLIGENCE.
+<br/>
 
-### INNOVATE WITHOUT LIMITS.
+**"Code with Purpose. Secure with Intelligence. Innovate Without Limits."**
 
-*RHODE | RKS-Lab-Dev*
+<br/>
 
-**Full-Stack Development • IT Security Engineering • Ethical Hacking**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:075985,100:00D9FF&height=150&section=footer&text=RHODE&fontSize=35&fontColor=FFFFFF&fontAlignY=65" width="100%"/>
+
+**RHODE | FULL-STACK DEVELOPER & IT SECURITY ENGINEER**
+
+*Engineering Secure Digital Experiences.*
 
 </div>
+
+<!-- ============================================================
+     END OF RHODE PROFILE README
+     ============================================================ -->
+
+
+
