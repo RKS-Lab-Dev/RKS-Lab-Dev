@@ -66,6 +66,19 @@ A repository dedicated to SQL Server learning resources and database-related pra
 
 ### 💻 Software Engineering & Development
 
+<p align="left">   
+ <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />   
+ <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />   
+ <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />   
+ <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />   
+ <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=239120" alt="C#" />   
+ <img src="https://img.shields.io/badge/.NET-000000?style=for-the-badge&logo=dotnet&logoColor=512BD4" alt=".NET" />   
+ <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />   
+ <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />   
+ <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />   
+ <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" /> 
+</p>
+
 - **Frontend Development:** HTML5, CSS3, JavaScript, TypeScript, React.js
 - **Backend Development:** Node.js, C#, .NET, RESTful APIs
 - **Software Engineering:** Object-Oriented Programming (OOP), Data Structures & Algorithms, Design Patterns
@@ -74,6 +87,22 @@ A repository dedicated to SQL Server learning resources and database-related pra
 - **Software Testing:** Unit Testing, Integration Testing, Debugging
 
 ### 🔐 Cybersecurity & Application Security
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/Burp%20Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=FFFFFF" alt="OWASP" />
+<img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=2596CD" alt="Metasploit" />
+<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=4EAA25" alt="Nmap" />
+<img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark" />
+<img src="https://img.shields.io/badge/Nessus-000000?style=for-the-badge&logo=tenable&logoColor=00A88F" alt="Nessus" />
+<img src="https://img.shields.io/badge/Kali%20Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/Cobalt_Strike-000000?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Cobalt Strike" />
+<img src="https://img.shields.io/badge/SOC-000000?style=for-the-badge&logo=shield&logoColor=FF6633" alt="Security Operations Center" />
+<img src="https://img.shields.io/badge/SIEM-000000?style=for-the-badge&logo=elastic&logoColor=00A9E0" alt="SIEM" /> 
+
+ 
+</p>
 
 - **Penetration Testing:** Vulnerability Assessment, Security Testing
 - **Application Security:** OWASP Top 10, Secure Code Review, API Security
@@ -84,6 +113,19 @@ A repository dedicated to SQL Server learning resources and database-related pra
 
 ### ☁️ DevOps, Cloud & Infrastructure
 
+<p align="left">
+
+<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-000000?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-000000?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS" />
+<img src="https://img.shields.io/badge/Microsoft%20Azure-000000?style=for-the-badge&logo=microsoftazure&logoColor=0078D4" alt="Microsoft Azure" />
+<img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=powershell&logoColor=5391FE" alt="PowerShell" />
+<img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash" />
+
+</p>
+
 - **Version Control & Collaboration:** Git, GitHub
 - **CI/CD:** Continuous Integration & Continuous Deployment
 - **Infrastructure:** Linux, Windows
@@ -92,6 +134,15 @@ A repository dedicated to SQL Server learning resources and database-related pra
 - **Automation:** GitHub Actions
 
 ### 🗄️ Databases & Data Management
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
+<img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-000000?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927" alt="Microsoft SQL Server" />
+ 
+</p>
 
 - **Database Design:** Database Modeling, Entity-Relationship Diagrams (ERD), Database Normalization
 - **Database Management:** SQL Queries, CRUD Operations, Data Manipulation
@@ -162,10 +213,25 @@ I welcome opportunities to collaborate, exchange knowledge, and contribute to me
 
 ## 📫 Let's Connect
 
-- **GitHub:** [RKS-Lab-Dev](https://github.com/RKS-Lab-Dev)
-- **GitHub Sponsors:** [Support my work](https://github.com/sponsors/RKS-Lab-Dev)
-- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/rhodespaakh/)
-- **Email:** rhodespaakh@outlook.com
+<div align="center">
+
+<a href="https://github.com/https://github.com/RKS-Lab-Dev/">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/https://github.com/RKS-Lab-Dev/">
+<img src="https://img.shields.io/badge/GitHubSponsors-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/rhodespaakh/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="rhodespaakh@outlook.com/">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
