@@ -1,3 +1,5 @@
+<div align="center">
+ 
 # 👋 Hi, I'm RHODE | RKS-Lab-Dev
 
 ### Full-Stack Developer & IT Security Engineer
@@ -5,6 +7,8 @@
 **Building scalable software. Securing applications. Engineering reliable digital solutions.**
 
 I am passionate about software engineering, application security, and ethical hacking. My focus is on building maintainable applications, identifying security weaknesses, and developing secure digital solutions.
+
+</div>
 
 ---
 
@@ -237,6 +241,10 @@ I welcome opportunities to collaborate, exchange knowledge, and contribute to me
 
 ## 💡 Professional Philosophy
 
+<div align="center">
+ 
 **CODE WITH PURPOSE. SECURE WITH INTELLIGENCE. INNOVATE WITHOUT LIMITS.**
 
 Building technology is important. Building it securely is essential.
+
+</div>
