@@ -2,27 +2,36 @@
  
 # Hi, I'm Rhode 👋
 
-### Aspiring Cybersecurity Specialist | Full-Stack Developer | Penetration Testing | SOC Operations
+### Full-Stack Developer
+## Cybersecurity | Penetration Testing | SOC Operations
 
 </div>
 
-I build secure software applications and explore cybersecurity from both offensive and defensive perspectives.
+Building secure applications, identifying vulnerabilities, and strengthening digital systems through offensive and defensive security.
 
-My interests combine **Full-Stack Development**, **Penetration Testing**, and **Security Operations (SOC)**.
+## 👨‍💻 About Me
 
-I enjoy identifying vulnerabilities, analyzing security events, investigating suspicious activities, and implementing practical solutions to strengthen digital systems.
+I'm a Full-Stack Developer with a strong interest in
+Cybersecurity, specializing in offensive and defensive
+security practices.
 
+My technical interests combine three complementary areas:
 
-### 🎯 My Core Focus
+- 💻 **Software Development:** Designing and building
+  full-stack applications, REST APIs, and database-driven
+  systems.
 
-- 💻 **Full-Stack Development:** Building end-to-end applications, REST APIs, and database-driven systems.
-- 🔴 **Offensive Security:** Web application security testing, vulnerability assessment, and authorized penetration testing.
-- 🔵 **Defensive Security:** SIEM monitoring, security alert analysis, threat detection, and incident investigation.
-- 🛡️ **Security Engineering:** Integrating security into application architecture and the software development lifecycle.
+- 🔴 **Penetration Testing:** Assessing application security,
+  identifying vulnerabilities, and understanding attack
+  surfaces through authorized security testing.
 
----
+- 🔵 **Security Operations (SOC):** Analyzing security logs,
+  investigating alerts, monitoring threats, and understanding
+  incident response processes.
 
-**Build. Test. Detect. Defend.**
+My objective is to bridge software engineering and
+cybersecurity by building applications that are functional,
+maintainable, and secure by design.
 
 ---
 
