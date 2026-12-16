@@ -1,14 +1,28 @@
 <div align="center">
  
-# 👋 Hi, I'm RHODE | RKS-Lab-Dev
+# Hi, I'm Rhode 👋
 
-### Full-Stack Developer & IT Security Engineer
-
-**Building scalable software. Securing applications. Engineering reliable digital solutions.**
-
-I am passionate about software engineering, application security, and ethical hacking. My focus is on building maintainable applications, identifying security weaknesses, and developing secure digital solutions.
+### Aspiring Cybersecurity Specialist | Full-Stack Developer | Penetration Testing | SOC Operations
 
 </div>
+
+I build secure software applications and explore cybersecurity from both offensive and defensive perspectives.
+
+My interests combine **Full-Stack Development**, **Penetration Testing**, and **Security Operations (SOC)**.
+
+I enjoy identifying vulnerabilities, analyzing security events, investigating suspicious activities, and implementing practical solutions to strengthen digital systems.
+
+
+### 🎯 My Core Focus
+
+- 💻 **Full-Stack Development:** Building end-to-end applications, REST APIs, and database-driven systems.
+- 🔴 **Offensive Security:** Web application security testing, vulnerability assessment, and authorized penetration testing.
+- 🔵 **Defensive Security:** SIEM monitoring, security alert analysis, threat detection, and incident investigation.
+- 🛡️ **Security Engineering:** Integrating security into application architecture and the software development lifecycle.
+
+---
+
+**Build. Test. Detect. Defend.**
 
 ---
 
