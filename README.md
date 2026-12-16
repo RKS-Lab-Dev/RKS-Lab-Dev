@@ -195,6 +195,75 @@ I am interested in practical cybersecurity exercises and security research, part
 My goal is to continuously improve my ability to identify, understand, and mitigate security vulnerabilities in controlled and authorized environments.
 
 ---
+---
+
+## 🔴 Active Directory Penetration Testing Lab
+
+### 1. Scope and Engagement Context
+
+**Target Environment**
+
+A simulated small-to-medium-sized enterprise (SME) environment consisting of:
+- A web-based extranet portal.
+- An internal corporate network managed by Active Directory.
+- One Domain Controller.
+- Two client workstations.
+- One file server.
+
+**Testing Approach**
+
+Grey-box penetration testing, starting with either:
+- Initial access to the internal network; or
+- A standard, unprivileged user account.
+
+**Assessment Objectives**
+
+Evaluate the security posture of the simulated enterprise environment by assessing potential attack paths, privilege escalation opportunities, and weaknesses in Active Directory.
+
+The primary objective is to demonstrate the potential compromise of a Domain Administrator account and simulate the controlled extraction of designated test data.
+
+---
+
+### 2. Technical Execution – PTES-Based Methodology
+
+The assessment is structured around the following penetration testing phases:
+
+| **Phase** | **Key Activities** | **Tools & Technologies** |
+|---|---|---|
+| **Reconnaissance & Enumeration** | Map active hosts, identify exposed services such as SMB, LDAP, and Kerberos, and collect Active Directory information and relationship data. | Nmap, BloodHound, CrackMapExec / NetExec |
+| **Initial Access & Exploitation** | Assess the web portal for vulnerabilities, including SQL injection and insecure file-upload functionality. Evaluate network misconfigurations, including LLMNR/NBT-NS exposure, within the authorized lab environment. | Burp Suite, Responder, Hashcat |
+| **Lateral Movement** | Assess the security implications of recovered credentials and authentication weaknesses. Examine lateral movement scenarios involving Pass-the-Hash and Kerberos delegation attacks, including Kerberoasting and AS-REP Roasting. | Impacket, Rubeus, Evil-WinRM |
+| **Privilege Escalation** | Identify and assess excessive Active Directory permissions, misconfigured Access Control Lists (ACLs), local Windows privilege escalation opportunities, and Active Directory Certificate Services (AD CS) weaknesses. | PowerView, Mimikatz, Certipy |
+
+---
+
+### 3. Security Assessment Focus
+
+This laboratory focuses on evaluating security weaknesses across three interconnected areas:
+
+- **Web Application Security:** Identifying vulnerabilities that could expose the internal environment to compromise.
+- **Active Directory Security:** Assessing identity management, authentication mechanisms, permissions, and domain security configurations.
+- **Windows Enterprise Security:** Evaluating endpoint security, privilege management, and potential lateral movement paths.
+
+---
+
+### 4. Expected Deliverables
+
+- Technical documentation of the assessment methodology.
+- Identification and classification of security weaknesses.
+- Evidence collected within the authorized laboratory environment.
+- Risk assessment and potential business impact.
+- Actionable remediation recommendations.
+
+---
+
+**Environment:** Simulated enterprise infrastructure — authorized security testing only.
+
+**Methodology:** PTES-inspired penetration testing approach.
+
+**Focus Areas:** Web Application Security | Active Directory | Windows Security | Privilege Escalation.
+
+---
 
 ## 📊 GitHub Analytics
 
