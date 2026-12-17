@@ -129,9 +129,9 @@ My technical skill set combines software engineering, application security, offe
 
 | **Level** | **Description** |
 |---|---|
-| 🟢 **Level 3 – Advanced** | Strong practical knowledge, independent implementation, troubleshooting, and technical problem-solving. |
-| 🔵 **Level 2 – Intermediate** | Practical experience with the ability to implement and adapt solutions independently in familiar scenarios. |
-| 🟡 **Level 1 – Foundational** | Fundamental knowledge and basic practical understanding of the technology. |
+| 🟢 **Level 3 – Advanced** | Strong technical knowledge, independent implementation, troubleshooting and problem-solving. |
+| 🔵 **Level 2 – Intermediate** | Practical experience and independent implementation in familiar scenarios. |
+| 🟡 **Level 1 – Foundational** | Fundamental knowledge and basic practical understanding. |
 
 > My proficiency levels reflect practical knowledge, technical autonomy,
 > and the ability to apply technologies to real-world scenarios.
@@ -227,8 +227,8 @@ and continuous professional learning.
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
   </a>
 
-  <a href="mailto:your.professional@email.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Address"/>
+  <a href="mailto:votre-adresse-reelle@exemple.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Address"/>
   </a>
 </p>
 
