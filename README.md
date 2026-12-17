@@ -5,18 +5,13 @@
   Full-Stack Developer | Cybersecurity Enthusiast
 </h3>
 
-<div align="center">
-
-### Penetration Testing · SOC Operations · Application Security
-
-</div>
-
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Full-Stack+Developer;Cybersecurity+Enthusiast;Penetration+Testing;SOC+Operations+%26+Threat+Detection" />
 </p>
 
 <p align="center">
 Building scalable applications. Identifying vulnerabilities.  
+<br>
 Strengthening digital systems through secure engineering and offensive and defensive security practices.
 </p>
 
