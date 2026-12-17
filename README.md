@@ -34,11 +34,13 @@ I aim to bridge software development and cybersecurity by building applications 
 
 ### 🔧 2. Embedded Systems & Firmware Development
 
-### 🔴 3. Offensive Security – Penetration Testing
+### 📊 3. Data Analysis & Scientific Computing with Python
 
-### 🔵 4. Defensive Security – SOC Operations
+### 🔴 4. Offensive Security – Penetration Testing
 
-### 🛡️ 5. DevOps, Infrastructure & Secure Engineering
+### 🔵 5. Defensive Security – SOC Operations
+
+### 🛡️ 6. DevOps, Infrastructure & Secure Engineering
 
 **Mission:** Build innovative applications, identify security weaknesses, and contribute to a safer digital environment.
 
@@ -54,94 +56,70 @@ My technical skill set combines software engineering, application security, offe
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,java,cs,c,cpp,mysql,mongodb,postgresql" />
 </p>
 
-**Languages & Frameworks**
-- C#, .NET, Python, Java
-- JavaScript, TypeScript
-- HTML5, CSS3
 
-**Backend & API Development**
-- REST API Development & Integration
-- Backend Architecture
-- Authentication & Authorization
-- Entity Framework / ORM
-
-**Frontend Development**
-- Responsive Web Development
-- Component-Based Architecture
-- Frontend & Backend Integration
-
-**Embedded Systems & Firmware Development**
-- Embedded C / C++ Programming
-- Microcontroller Programming
-- Firmware Development
-- Hardware–Software Integration
-- Low-Level Programming
-- Memory Management & Resource Optimization
-- Real-Time Systems Fundamentals
-
-**Databases**
-- Microsoft SQL Server
-- MySQL, PostgreSQL, SQLite
-- Database Design & Management
-- SQL Query Optimization
+| **Category** | **Skills & Technologies** |
+|---|---|
+| **Languages & Frameworks** | C#, .NET, Python, Java, JavaScript, TypeScript, HTML5, CSS3 |
+| **Backend & API Development** | REST API Development & Integration, Backend Architecture, Authentication & Authorization, Entity Framework / ORM |
+| **Frontend Development** | Responsive Web Development, Component-Based Architecture, Frontend & Backend Integration |
+| **Databases** | Microsoft SQL Server, MySQL, PostgreSQL, SQLite, Database Design & Management, SQL Query Optimization |
 
 ---
 
-### 🔴 2. Offensive Security – Penetration Testing
+### 🔧 2. Embedded Systems & Firmware Development
 
-**Core Areas**
-- Web Application Penetration Testing
-- API Security Assessment
-- Vulnerability Assessment
-- OWASP Top 10
-- Active Directory Security Assessment
-- Security Testing & Reporting
-
-**Tools & Technologies**
-- Burp Suite
-- Nmap
-- Wireshark
-- Metasploit
-- Cobalt Strike
-- BloodHound
-- Impacket
+| **Category** | **Skills & Technologies** |
+|---|---|
+| **Programming** | Embedded C / C++, Low-Level Programming |
+| **Hardware & Firmware** | Microcontroller Programming, Firmware Development, Hardware–Software Integration |
+| **System Optimization** | Memory Management, Resource Optimization, Real-Time Systems Fundamentals |
 
 ---
 
-### 🔵 3. Defensive Security – SOC Operations
+### 📊 3. Data Analysis & Scientific Computing with Python
 
-**Core Areas**
-- Security Monitoring
-- SIEM Operations
-- Log Analysis
-- Security Alert Triage
-- Threat Detection
-- Incident Investigation
-- Incident Response Fundamentals
-
-**Tools & Technologies**
-- Wazuh
-- Splunk
-- Microsoft Sentinel
-- Elastic Security
-- Security Onion
+| **Category** | **Skills & Technologies** |
+|---|---|
+| **Data Manipulation & Analysis** | Pandas, DataFrames, Data Cleaning, Data Filtering, Data Transformation, Data Aggregation |
+| **Numerical Computing** | NumPy, Array Manipulation, Vectorization, Mathematical Operations, Statistical Computing |
+| **Data Visualization** | Matplotlib, Data Visualization, Charts, Graphs, Statistical Plots |
+| **Data Processing** | CSV and Excel Data Processing, Data Exploration, Exploratory Data Analysis (EDA) |
+| **Python Ecosystem** | Python, Jupyter Notebook, NumPy, Pandas, Matplotlib |
 
 ---
 
-### 🛡️ 4. DevOps, Infrastructure & Secure Engineering
+### 🔴 4. Offensive Security – Penetration Testing
 
-**Development & Automation**
-- Git & GitHub
-- GitHub Actions
-- CI/CD Pipelines
-- Docker
-- PowerShell, Bash, Python Scripting
+| **Category** | **Skills & Technologies** |
+|---|---|
+| **Core Areas** | Web Application Penetration Testing, API Security Assessment, Vulnerability Assessment, OWASP Top 10 |
+| **Infrastructure Security** | Active Directory Security Assessment, Security Testing & Reporting |
+| **Tools & Technologies** | Burp Suite, Nmap, Wireshark, Metasploit, Cobalt Strike, BloodHound, Impacket |
 
-**Infrastructure & Security**
-- Windows & Linux Administration
-- Network Security Fundamentals
-- Secure Software Development Lifecycle (SSDLC)
-- DevSecOps Fundamentals
+---
+
+### 🔵 5. Defensive Security – SOC Operations
+
+| **Category** | **Skills & Technologies** |
+|---|---|
+| **Security Monitoring** | Security Monitoring, SIEM Operations, Log Analysis |
+| **Threat Detection & Response** | Security Alert Triage, Threat Detection, Incident Investigation, Incident Response Fundamentals |
+| **Tools & Technologies** | Wazuh, Splunk, Microsoft Sentinel, Elastic Security, Security Onion |
+
+---
+
+### 🛡️ 6. DevOps, Infrastructure & Secure Engineering
+
+| **Category** | **Skills & Technologies** |
+|---|---|
+| **Development & Automation** | Git, GitHub, GitHub Actions, CI/CD Pipelines, Docker |
+| **Scripting & Automation** | PowerShell, Bash, Python Scripting |
+| **Infrastructure Administration** | Windows & Linux Administration |
+| **Infrastructure Security** | Network Security Fundamentals, Secure Software Development Lifecycle (SSDLC), DevSecOps Fundamentals |
+
+---
+
+> **Continuous Improvement:** I believe in continuous learning, practical experience, and applying secure engineering principles to build reliable, maintainable, and resilient systems.
 
 ---
 
