@@ -59,15 +59,6 @@ My technical skill set combines software engineering, application security, offe
 - JavaScript, TypeScript
 - HTML5, CSS3
 
-**Embedded Systems & Firmware Development**
-- Embedded C / C++ Programming
-- Microcontroller Programming
-- Firmware Development
-- Hardware–Software Integration
-- Low-Level Programming
-- Memory Management & Resource Optimization
-- Real-Time Systems Fundamentals
-
 **Backend & API Development**
 - REST API Development & Integration
 - Backend Architecture
@@ -78,6 +69,15 @@ My technical skill set combines software engineering, application security, offe
 - Responsive Web Development
 - Component-Based Architecture
 - Frontend & Backend Integration
+
+**Embedded Systems & Firmware Development**
+- Embedded C / C++ Programming
+- Microcontroller Programming
+- Firmware Development
+- Hardware–Software Integration
+- Low-Level Programming
+- Memory Management & Resource Optimization
+- Real-Time Systems Fundamentals
 
 **Databases**
 - Microsoft SQL Server
