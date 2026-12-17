@@ -41,55 +41,106 @@ I aim to bridge software development and cybersecurity by building applications 
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Technical Skills & Technologies
 
-### 💻 Programming & Development
+My technical skill set combines software engineering, application security, offensive security, and defensive security operations.
+
+### 💻 1. Full-Stack Development
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,java,cs,c,cpp,mysql,mongodb,postgresql" />
 </p>
 
+**Languages & Frameworks**
+- C#, .NET, Python, Java
+- JavaScript, TypeScript
+- HTML5, CSS3
 
+**Backend & API Development**
+- REST API Development & Integration
+- Backend Architecture
+- Authentication & Authorization
+- Entity Framework / ORM
 
-- 🌐 **Frontend Development:** HTML5, CSS3, JavaScript, TypeScript, React.js.
-- ⚙️ **Backend Development:** Node.js, Python, Java, C#, .NET, RESTful APIs.
-- 🧠 **Software Engineering:** Object-Oriented Programming (OOP), Data Structures & Algorithms, Design Patterns.
-- 🏗️ **Software Architecture:** Modular Design, Clean Code, Scalable and Maintainable Applications.
-- 🔄 **Version Control:** Git, GitHub, Branching, Merging, and Collaborative Workflows.
-- 🧪 **Software Testing:** Unit Testing, Integration Testing, Debugging, and Test-Driven Development (TDD).
-- 🗄️ **Database Management:** MySQL, PostgreSQL, MongoDB, SQL.
-- 🔌 **API Development:** REST APIs, JSON, API Integration, Authentication.
-- 🐳 **DevOps & Deployment:** Docker, Linux, CI/CD, GitHub Actions.
-- 🔒 **Application Security:** Secure Coding, OWASP Top 10, Input Validation, Authentication & Authorization.
+**Frontend Development**
+- Responsive Web Development
+- Component-Based Architecture
+- Frontend & Backend Integration
 
-### 🔐 Cybersecurity & Penetration Testing
+**Databases**
+- Microsoft SQL Server
+- MySQL, PostgreSQL, SQLite
+- Database Design & Management
+- SQL Query Optimization
 
-- 🎯 **Penetration Testing:** Vulnerability Assessment, Security Testing, Ethical Hacking.
-- 🌐 **Application Security:** OWASP Top 10, Secure Code Review, API Security, Web Application Security.
-- 🛡️ **Security Operations (SOC):** Security Monitoring, Alert Triage, Incident Response, Security Event Investigation.
-- 📊 **SIEM & Threat Detection:** Log Analysis, Event Correlation, Security Alert Investigation, Threat Detection.
-- 📡 **Network Security:** Network Traffic Analysis, Network Scanning, Network Reconnaissance, Network Security Assessment.
-- 🧰 **Security Tools:** Kali Linux, Metasploit, Cobalt Strike, Burp Suite, Nmap, Wireshark, Nessus.
-- 🔴 **Red Team Operations:** Adversary Simulation, MITRE ATT&CK, Attack Surface Analysis.
-- 🔵 **Blue Team Operations:** Threat Hunting, Endpoint Detection & Response (EDR), IDS/IPS Monitoring, Security Hardening.
-- 🔬 **Digital Forensics & Incident Response (DFIR):** Evidence Collection, Digital Forensics, Incident Investigation, Malware Analysis.
-- ☁️ **Cloud Security:** AWS Security, Azure Security, Identity and Access Management (IAM).
+---
 
-### 🛡️ SOC Operations & Blue Team
+### 🔴 2. Offensive Security – Penetration Testing
 
-- 📊 **SIEM Monitoring:** Security event monitoring and alert triage.
-- 🔍 **Security Event Analysis:** Investigating suspicious activities and security alerts.
-- 📁 **Log Analysis:** Analyzing system, application, and network logs.
-- 🚨 **Threat Detection:** Identifying malicious behavior and potential security threats.
-- 🛠️ **Incident Response:** Investigating, containing, and documenting security incidents.
-- 🌐 **Threat Intelligence:** Gathering and analyzing Indicators of Compromise (IOCs).
-- 📡 **Network Traffic Analysis:** Inspecting network traffic to identify anomalies and suspicious connections.
-- 💻 **Endpoint Detection & Response (EDR):** Monitoring endpoints, detecting malicious activities, and investigating endpoint threats.
-- 🎯 **MITRE ATT&CK Framework:** Mapping adversary tactics, techniques, and procedures (TTPs).
-- 🔬 **Digital Forensics & Incident Response (DFIR):** Collecting and analyzing digital evidence during security investigations.
-- 🔐 **Vulnerability Management:** Identifying, assessing, prioritizing, and tracking security vulnerabilities.
-- 🕵️ **Threat Hunting:** Proactively searching for hidden threats and suspicious activities across environments.
-- 🛡️ **IDS/IPS Monitoring:** Monitoring intrusion detection and prevention systems to identify and block malicious network activity.
+**Core Areas**
+- Web Application Penetration Testing
+- API Security Assessment
+- Vulnerability Assessment
+- OWASP Top 10
+- Active Directory Security Assessment
+- Security Testing & Reporting
+
+**Tools & Technologies**
+- Burp Suite
+- Nmap
+- Wireshark
+- Metasploit
+- BloodHound
+- Impacket
+
+---
+
+### 🔵 3. Defensive Security – SOC Operations
+
+**Core Areas**
+- Security Monitoring
+- SIEM Operations
+- Log Analysis
+- Security Alert Triage
+- Threat Detection
+- Incident Investigation
+- Incident Response Fundamentals
+
+**Tools & Technologies**
+- Wazuh
+- Splunk
+- Microsoft Sentinel
+- Elastic Security
+- Security Onion
+
+---
+
+### 🛡️ 4. DevOps, Infrastructure & Secure Engineering
+
+**Development & Automation**
+- Git & GitHub
+- GitHub Actions
+- CI/CD Pipelines
+- Docker
+- PowerShell, Bash, Python Scripting
+
+**Infrastructure & Security**
+- Windows & Linux Administration
+- Network Security Fundamentals
+- Secure Software Development Lifecycle (SSDLC)
+- DevSecOps Fundamentals
+
+---
+
+### 📚 Technology Proficiency
+
+| Proficiency Level | Description |
+|---|---|
+| **Proficient** | Technologies I can use independently and confidently. |
+| **Project Experience** | Technologies applied in practical projects or laboratories. |
+| **Currently Learning** | Technologies I am actively studying and exploring. |
+
+> I believe in continuous learning, practical experience, and building secure, reliable software through engineering best practices.
 
 ---
 
