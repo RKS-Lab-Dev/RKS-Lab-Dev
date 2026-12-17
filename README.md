@@ -1,5 +1,5 @@
 
-# 👨‍💻 RHODE
+<h1 align="center">👨‍💻 RHODE</h1>
 
 <h3 align="center">
   Full-Stack Developer | Cybersecurity | Penetration Testing | SOC Operations
