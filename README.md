@@ -10,10 +10,6 @@
 
 </p>
 
-
-
-
-
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Cybersecurity-00F7FF?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Development-Full--Stack-blue?style=for-the-badge"/>
@@ -90,6 +86,7 @@ My technical skill set combines software engineering, application security, offe
 - Nmap
 - Wireshark
 - Metasploit
+- Cobalt Strike
 - BloodHound
 - Impacket
 
