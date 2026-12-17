@@ -90,7 +90,7 @@ I enjoy developing modern applications, analyzing security vulnerabilities, and 
 
 <!-- Operating Systems & Development Tools -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github,docker,vscode,bash" alt="Linux, Ubuntu, Git, GitHub, Docker, Visual Studio Code, and Bash"/>
+  <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,git,github,docker,vscode,bash,powershell" alt="Windows, Linux, Ubuntu, Git, GitHub, Docker, Visual Studio Code, Bash and PowerShell"/>
 </p>
 
 <!-- IDEs & Code Editors -->
