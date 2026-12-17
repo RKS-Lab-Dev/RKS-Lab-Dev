@@ -84,22 +84,13 @@ I enjoy developing modern applications, analyzing security vulnerabilities, and 
 - 🕵️ **Threat Hunting:** Proactively searching for hidden threats and suspicious activities across environments.
 - 🛡️ **IDS/IPS Monitoring:** Monitoring intrusion detection and prevention systems to identify and block malicious network activity.
 
+---
 
-### ⚙️ Tools & Platforms
+## ⚙️ Tools & Platforms
 
 <!-- Operating Systems & Development Tools -->
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github,docker,vscode,bash" alt="Linux, Ubuntu, Git, GitHub, Docker, Visual Studio Code, and Bash"/>
-</p>
-
-<!-- Cybersecurity Tools -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Parrot_OS-15AABF?style=for-the-badge&logo=linux&logoColor=white" alt="Parrot OS"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit"/>
-  <img src="https://img.shields.io/badge/Cobalt_Strike-000000?style=for-the-badge" alt="Cobalt Strike"/>
-  <img src="https://img.shields.io/badge/SIEM-6A5ACD?style=for-the-badge" alt="SIEM Tools"/>
 </p>
 
 <!-- IDEs & Code Editors -->
@@ -110,6 +101,21 @@ I enjoy developing modern applications, analyzing security vulnerabilities, and 
   <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm"/>
   <img src="https://img.shields.io/badge/Qt_Creator-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt Creator"/>
   <img src="https://img.shields.io/badge/Code%3A%3ABlocks-000000?style=for-the-badge" alt="Code::Blocks"/>
+</p>
+
+<!-- Cybersecurity Tools -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Parrot_OS-15AABF?style=for-the-badge&logo=linux&logoColor=white" alt="Parrot OS"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cobalt_Strike-000000?style=for-the-badge&logo=cobalt_Strike&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nessus-00A88F?style=for-the-badge&logo=nessus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SOC-2E86C1?style=for-the-badge&logo=soc&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SIEM-6A5ACD?style=for-the-badge&logo=siem&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white"/>
 </p>
   
 ---
