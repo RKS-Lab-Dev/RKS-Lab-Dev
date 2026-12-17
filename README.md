@@ -1,15 +1,23 @@
 
-<h1 align="center">👨‍💻 RHODE</h1>
+<h1 align="center"> Hi, I'm Rhode 👋 </h1>
 
 <h3 align="center">
   Full-Stack Developer | Cybersecurity Enthusiast
 </h3>
-<h3 align="center">
-  Penetration Testing | SOC Operations | Application Security
-</h3>
+
+<div align="center">
+
+### Penetration Testing · SOC Operations · Application Security
+
+</div>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Full-Stack+Developer;Cybersecurity+Enthusiast;Penetration+Testing;SOC+Operations+%26+Threat+Detection" />
+</p>
+
+<p align="center">
+Building scalable applications. Identifying vulnerabilities.  
+Strengthening digital systems through secure engineering and offensive and defensive security practices.
 </p>
 
 <p align="center">
@@ -22,9 +30,11 @@
 
 ## 🚀 About Me
 
-I'm a Full-Stack Developer with a strong interest in cybersecurity, penetration testing, and Security Operations Center (SOC) operations.
+I'm a Full-Stack Developer with a strong interest in Cybersecurity, particularly Penetration Testing and Security Operations (SOC).
 
-I enjoy developing modern applications, analyzing security vulnerabilities, and exploring technologies that improve digital security.
+My technical interests combine software engineering, application security, vulnerability assessment, and security monitoring.
+
+I aim to bridge software development and cybersecurity by building applications that are functional, maintainable, and secure by design.
 
 - 💻 Full-Stack Web Development
 - 🔐 Ethical Hacking & Penetration Testing
