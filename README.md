@@ -1,18 +1,16 @@
 
 <h1 align="center"> Hi, I'm Rhode 👋 </h1>
 
-<h3 align="center">
-  Full-Stack Developer | Cybersecurity Enthusiast
-</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Full-Stack+Developer;Cybersecurity+Enthusiast;Penetration+Testing;SOC+Operations+%26+Threat+Detection" />
+### Full-Stack Developer | Cybersecurity Enthusiast
 
-</p>
+**Application Security · Penetration Testing · SOC Operations**
 
-<p align="center">
-  <strong>Application Security · Penetration Testing · SOC Operations</strong>
-</p>
+Building scalable applications, identifying vulnerabilities,
+and strengthening digital systems through secure engineering.
+
+</div>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Cybersecurity-00F7FF?style=for-the-badge"/>
