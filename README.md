@@ -22,11 +22,15 @@ and strengthening digital systems through secure engineering.
 
 ## 🚀 About Me
 
-I'm a Full-Stack Developer with a strong interest in Cybersecurity, particularly Penetration Testing and Security Operations (SOC).
+I'm a Full-Stack Developer with a strong interest in Cybersecurity,
+particularly Penetration Testing and Security Operations (SOC).
 
-My technical interests combine software engineering, application security, vulnerability assessment, and security monitoring.
+My technical interests combine software engineering,
+application security, embedded systems, and data analysis.
 
-I aim to bridge software development and cybersecurity by building applications that are functional, maintainable, and secure by design.
+I aim to bridge software development and cybersecurity
+by building applications that are functional, maintainable,
+and secure by design.
 
 ### 💻 1. Full-Stack Development
 
