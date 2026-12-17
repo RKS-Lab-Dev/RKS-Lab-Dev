@@ -78,11 +78,11 @@ My technical skill set combines software engineering, application security, offe
 
 | **Category** | **Skills & Technologies** |
 |---|---|
-| **Data Manipulation & Analysis** | Pandas, DataFrames, Data Cleaning, Data Filtering, Data Transformation, Data Aggregation |
-| **Numerical Computing** | NumPy, Array Manipulation, Vectorization, Mathematical Operations, Statistical Computing |
-| **Data Visualization** | Matplotlib, Data Visualization, Charts, Graphs, Statistical Plots |
-| **Data Processing** | CSV and Excel Data Processing, Data Exploration, Exploratory Data Analysis (EDA) |
-| **Python Ecosystem** | Python, Jupyter Notebook, NumPy, Pandas, Matplotlib |
+| **Data Manipulation** | Pandas, DataFrames, Data Cleaning, Data Transformation |
+| **Numerical Computing** | NumPy, Array Manipulation, Vectorization, Statistical Computing |
+| **Data Visualization** | Matplotlib, Charts, Graphs, Statistical Plots |
+| **Data Exploration** | Exploratory Data Analysis (EDA), CSV & Excel Processing |
+| **Development Environment** | Python, Jupyter Notebook |
 
 ---
 
@@ -121,15 +121,16 @@ My technical skill set combines software engineering, application security, offe
 
 ---
 
-### 📚 Technology Proficiency
+### 📚 Technology Proficiency Levels
 
-| Proficiency Level | Description |
+| **Level** | **Description** |
 |---|---|
-| **Proficient** | Technologies I can use independently and confidently. |
-| **Project Experience** | Technologies applied in practical projects or laboratories. |
-| **Currently Learning** | Technologies I am actively studying and exploring. |
+| 🟢 **Level 3 – Advanced** | Strong practical knowledge, independent implementation, troubleshooting, and technical problem-solving. |
+| 🔵 **Level 2 – Intermediate** | Practical experience with the ability to implement and adapt solutions independently in familiar scenarios. |
+| 🟡 **Level 1 – Foundational** | Fundamental knowledge and basic practical understanding of the technology. |
 
-> I believe in continuous learning, practical experience, and building secure, reliable software through engineering best practices.
+> My proficiency levels reflect practical knowledge, technical autonomy,
+> and the ability to apply technologies to real-world scenarios.
 
 ---
 
