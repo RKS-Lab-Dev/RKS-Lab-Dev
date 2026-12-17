@@ -38,9 +38,11 @@ I enjoy developing modern applications, analyzing security vulnerabilities, and 
 
 ### 💻 Programming & Development
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,java,cs,c,cpp,mysql,mongodb,postgresql" />
 </p>
+
+
 
 - 🌐 **Frontend Development:** HTML5, CSS3, JavaScript, TypeScript, React.js.
 - ⚙️ **Backend Development:** Node.js, Python, Java, C#, .NET, RESTful APIs.
@@ -54,19 +56,6 @@ I enjoy developing modern applications, analyzing security vulnerabilities, and 
 - 🔒 **Application Security:** Secure Coding, OWASP Top 10, Input Validation, Authentication & Authorization.
 
 ### 🔐 Cybersecurity & Penetration Testing
-
-<p>
-   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cobalt_Strike-000000?style=for-the-badge&logo=cobalt_Strike&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nessus-00A88F?style=for-the-badge&logo=nessus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SOC-2E86C1?style=for-the-badge&logo=soc&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SIEM-6A5ACD?style=for-the-badge&logo=siem&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white"/>
-</p>
 
 - 🎯 **Penetration Testing:** Vulnerability Assessment, Security Testing, Ethical Hacking.
 - 🌐 **Application Security:** OWASP Top 10, Secure Code Review, API Security, Web Application Security.
