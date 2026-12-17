@@ -1,7 +1,9 @@
 
 # 👨‍💻 RHODE
 
-### Full-Stack Developer | Cybersecurity | Penetration Testing | SOC Operations
+<h3 align="center">
+  Full-Stack Developer | Cybersecurity | Penetration Testing | SOC Operations
+</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Full-Stack+Developer;Cybersecurity+Enthusiast;Penetration+Testing;SOC+Operations+%26+Threat+Detection" />
