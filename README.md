@@ -117,12 +117,13 @@ I enjoy developing modern applications, analyzing security vulnerabilities, and 
 
 ## 📚 Currently Learning
 
-- Advanced Web Application Security
-- SOC Analysis & Threat Hunting
-- SIEM Technologies
-- Cloud Security
-- DevSecOps
-- Digital Forensics
+- 🌐 **Advanced Web Application Security:** Advanced Vulnerability Assessment, Web Exploitation, API Security.
+- 🛡️ **SOC Analysis & Threat Hunting:** Security Event Investigation, Threat Detection, Proactive Threat Hunting.
+- 📊 **SIEM Technologies:** Splunk, Microsoft Sentinel, Elastic Security (ELK Stack), Log Analysis.
+- ☁️ **Cloud Security:** AWS Security, Microsoft Azure Security, Cloud Infrastructure Protection.
+- ⚙️ **DevSecOps:** Secure CI/CD Pipelines, Security Automation, Container Security, SAST & DAST.
+- 🔬 **Digital Forensics:** Evidence Collection, Memory Forensics, Disk Forensics, Incident Investigation.
+
 
 ---
 
