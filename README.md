@@ -96,7 +96,8 @@ I enjoy developing modern applications, analyzing security vulnerabilities, and 
 - 🛡️ **IDS/IPS Monitoring:** Monitoring intrusion detection and prevention systems to identify and block malicious network activity.
 
 
-### ⚙️ Tools & Platforms
+## ⚙️ Tools & Platforms
+
 <!-- Operating Systems & Development Tools -->
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github,docker,vscode,bash" alt="Linux, Ubuntu, Git, GitHub, Docker, Visual Studio Code, and Bash"/>
