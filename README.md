@@ -79,7 +79,7 @@ I enjoy developing modern applications, analyzing security vulnerabilities, and 
 - 🔬 **Digital Forensics & Incident Response (DFIR):** Evidence Collection, Digital Forensics, Incident Investigation, Malware Analysis.
 - ☁️ **Cloud Security:** AWS Security, Azure Security, Identity and Access Management (IAM).
 
-## 🛡️ SOC Operations & Blue Team
+### 🛡️ SOC Operations & Blue Team
 
 - 📊 **SIEM Monitoring:** Security event monitoring and alert triage.
 - 🔍 **Security Event Analysis:** Investigating suspicious activities and security alerts.
@@ -96,7 +96,7 @@ I enjoy developing modern applications, analyzing security vulnerabilities, and 
 - 🛡️ **IDS/IPS Monitoring:** Monitoring intrusion detection and prevention systems to identify and block malicious network activity.
 
 
-## ⚙️ Tools & Platforms
+### ⚙️ Tools & Platforms
 
 <!-- Operating Systems & Development Tools -->
 <p align="center">
@@ -122,12 +122,7 @@ I enjoy developing modern applications, analyzing security vulnerabilities, and 
   <img src="https://img.shields.io/badge/Qt_Creator-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt Creator"/>
   <img src="https://img.shields.io/badge/Code%3A%3ABlocks-000000?style=for-the-badge" alt="Code::Blocks"/>
 </p>
-
   
- 
-
-
-
 ---
 
 ## 🚀 Featured Projects
