@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <strong>Application Security · Penetration Testing · SOC Operations</strong>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Focus-Cybersecurity-00F7FF?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Development-Full--Stack-blue?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Security-SOC%20Operations-green?style=for-the-badge"/>
@@ -26,12 +30,15 @@ My technical interests combine software engineering, application security, vulne
 
 I aim to bridge software development and cybersecurity by building applications that are functional, maintainable, and secure by design.
 
-- 💻 Full-Stack Web Development
-- 🔐 Ethical Hacking & Penetration Testing
-- 🛡️ SOC Operations & Threat Detection
-- 🌐 Network & Application Security
-- ⚙️ Secure Software Development
-- 📚 Continuous Learning & Technical Research
+### 💻 1. Full-Stack Development
+
+### 🔧 2. Embedded Systems & Firmware Development
+
+### 🔴 3. Offensive Security – Penetration Testing
+
+### 🔵 4. Defensive Security – SOC Operations
+
+### 🛡️ 5. DevOps, Infrastructure & Secure Engineering
 
 **Mission:** Build innovative applications, identify security weaknesses, and contribute to a safer digital environment.
 
@@ -239,7 +246,7 @@ and continuous professional learning.
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
   </a>
 
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:your.professional@email.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Address"/>
   </a>
 </p>
