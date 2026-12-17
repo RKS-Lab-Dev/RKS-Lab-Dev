@@ -97,10 +97,35 @@ I enjoy developing modern applications, analyzing security vulnerabilities, and 
 
 
 ### ⚙️ Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,git,github,docker,vscode,bash" />
+<!-- Operating Systems & Development Tools -->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github,docker,vscode,bash" alt="Linux, Ubuntu, Git, GitHub, Docker, Visual Studio Code, and Bash"/>
 </p>
+
+<!-- Cybersecurity Tools -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Parrot_OS-15AABF?style=for-the-badge&logo=linux&logoColor=white" alt="Parrot OS"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit"/>
+  <img src="https://img.shields.io/badge/Cobalt_Strike-000000?style=for-the-badge" alt="Cobalt Strike"/>
+  <img src="https://img.shields.io/badge/SIEM-6A5ACD?style=for-the-badge" alt="SIEM Tools"/>
+</p>
+
+<!-- IDEs & Code Editors -->
+<p align="center">
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
+  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse IDE"/>
+  <img src="https://img.shields.io/badge/Apache_NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white" alt="Apache NetBeans"/>
+  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm"/>
+  <img src="https://img.shields.io/badge/Qt_Creator-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt Creator"/>
+  <img src="https://img.shields.io/badge/Code%3A%3ABlocks-000000?style=for-the-badge" alt="Code::Blocks"/>
+</p>
+
+  
+ 
+
+
 
 ---
 
