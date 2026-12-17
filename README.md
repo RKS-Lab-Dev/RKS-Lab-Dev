@@ -207,12 +207,11 @@ My technical skill set combines software engineering, application security, offe
 
 ---
 
-## 🏆 Certifications
+### 🏆 Certifications & Professional Development
 
-- [Certification Name]
-- [Certification Name]
-- [Cybersecurity Training]
-- [Professional Development]
+Currently developing my technical expertise through
+hands-on projects, cybersecurity laboratories,
+and continuous professional learning.
 
 ---
 
