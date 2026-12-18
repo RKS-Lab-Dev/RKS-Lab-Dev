@@ -173,17 +173,17 @@ My technical skill set combines software engineering, application security, offe
 
 <!-- Cybersecurity Tools -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
   <img src="https://img.shields.io/badge/Parrot_OS-15AABF?style=for-the-badge&logo=linux&logoColor=white" alt="Parrot OS"/>
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cobalt_Strike-000000?style=for-the-badge&logo=cobalt_Strike&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nessus-00A88F?style=for-the-badge&logo=nessus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SOC-2E86C1?style=for-the-badge&logo=soc&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SIEM-6A5ACD?style=for-the-badge&logo=siem&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit"/>
+  <img src="https://img.shields.io/badge/Cobalt_Strike-000000?style=for-the-badge&logo=cobalt_Strike&logoColor=white" alt="Cobalt Strike"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/Nessus-00A88F?style=for-the-badge&logo=nessus&logoColor=white" alt="Nessus"/>
+  <img src="https://img.shields.io/badge/SOC-2E86C1?style=for-the-badge&logo=soc&logoColor=white" alt="SOC"/>
+  <img src="https://img.shields.io/badge/SIEM-6A5ACD?style=for-the-badge&logo=siem&logoColor=white" alt="SIEM"/>
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP"/>
 </p>
   
 ---
