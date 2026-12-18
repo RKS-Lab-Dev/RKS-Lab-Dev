@@ -108,21 +108,24 @@ My technical skill set combines software engineering, application security, offe
 
 ### 🔴 4. Offensive Security – Penetration Testing
 
-| **Category** | **Skills & Technologies** |
+| Category | Skills & Technologies |
 |---|---|
 | **Core Areas** | Web Application Penetration Testing, API Security Assessment, Vulnerability Assessment, OWASP Top 10 |
-| **Infrastructure Security** | Active Directory Security Assessment, Security Testing & Reporting |
+| **Internal Network Pentesting** | Internal Network Reconnaissance, Network Enumeration, Internal Infrastructure Security Testing, Privilege Escalation, Lateral Movement |
+| **Infrastructure Security** | Active Directory Security Assessment, Internal Network Security Testing, Security Testing & Reporting |
 | **Tools & Technologies** | Burp Suite, Nmap, Wireshark, Metasploit, Cobalt Strike, BloodHound, Impacket |
 
 ---
 
-### 🔵 5. Defensive Security – SOC Operations
+### 🔵 5. Defensive Security – Blue Team & SOC Operations
 
-| **Category** | **Skills & Technologies** |
+| Category | Skills & Technologies |
 |---|---|
-| **Security Monitoring** | Security Monitoring, SIEM Operations, Log Analysis |
-| **Threat Detection & Response** | Security Alert Triage, Threat Detection, Incident Investigation, Incident Response Fundamentals |
-| **Tools & Technologies** | Wazuh, Splunk, Microsoft Sentinel, Elastic Security, Security Onion |
+| **Core Areas** | Threat Detection, Security Monitoring, Security Event Analysis, Incident Response |
+| **Network Defense** | Internal Network Monitoring, Firewall Configuration & Management, Network Segmentation, Network Traffic Analysis |
+| **Security Monitoring** | Security Log Monitoring & Analysis, Network Traffic Monitoring, IDS/IPS Monitoring |
+| **Vulnerability Management** | Vulnerability Remediation, Security Patching, Security Hardening |
+| **Security Operations** | Alert Triage, Threat Investigation, Incident Handling, Security Event Correlation |
 
 ---
 
