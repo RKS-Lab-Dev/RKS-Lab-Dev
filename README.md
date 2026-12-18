@@ -25,31 +25,42 @@ and strengthening digital systems through secure engineering.
 
 ---
 
-## 🚀 About Me
+<h2>🚀 About Me</h2>
 
-I'm a Full-Stack Developer with a strong interest in Cybersecurity,
-particularly Penetration Testing and Security Operations (SOC).
+<p>
+  I'm a Full-Stack Developer with a strong interest in Cybersecurity,
+  particularly Penetration Testing and Security Operations (SOC).
+</p>
 
-My technical interests combine software engineering,
-application security, embedded systems, and data analysis.
+<p>
+  My technical interests combine software engineering,
+  application security, embedded systems, and data analysis.
+</p>
 
-I aim to bridge software development and cybersecurity
-by building applications that are functional, maintainable,
-and secure by design.
+<p>
+  I aim to bridge software development and cybersecurity by building
+  applications that are functional, maintainable, and secure by design.
+</p>
 
-### 💻 1. Full-Stack Development
+<hr/>
 
-### 🔧 2. Embedded Systems & Firmware Development
+<h2>🎯 Professional Focus</h2>
 
-### 📊 3. Data Analysis & Scientific Computing with Python
+<h3 align="center">
+  Full-Stack Development & Cybersecurity
+</h3>
 
-### 🔴 4. Offensive Security – Penetration Testing
+<p align="center">
+  <strong>Security Specializations</strong><br/>
+  Penetration Testing · SOC Operations
+</p>
 
-### 🔵 5. Defensive Security – SOC Operations
+<p align="center">
+  <strong>Additional Technical Areas</strong><br/>
+  Embedded Systems · Data Analysis · DevOps
+</p>
+<hr/>
 
-### 🛡️ 6. DevOps, Infrastructure & Secure Engineering
-
-**Mission:** Build innovative applications, identify security weaknesses, and contribute to a safer digital environment.
 
 ---
 
