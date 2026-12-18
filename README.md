@@ -126,6 +126,7 @@ My technical skill set combines software engineering, application security, offe
 | **Security Monitoring** | Security Log Monitoring & Analysis, Network Traffic Monitoring, IDS/IPS Monitoring |
 | **Vulnerability Management** | Vulnerability Remediation, Security Patching, Security Hardening |
 | **Security Operations** | Alert Triage, Threat Investigation, Incident Handling, Security Event Correlation |
+| **Tools & Technologies** | Wazuh, Splunk, ELK Stack, Microsoft Sentinel, Wireshark, Suricata, Zeek |
 
 ---
 
