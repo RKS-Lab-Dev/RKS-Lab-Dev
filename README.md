@@ -206,8 +206,9 @@ My technical skill set combines software engineering, application security, offe
 ## 📚 Currently Learning
 
 - 🌐 **Advanced Web Application Security:** Advanced Vulnerability Assessment, Web Exploitation, API Security.
-- 🛡️ **SOC Analysis & Threat Hunting:** Security Event Investigation, Mitre Att&Ck, Threat Detection, Proactive Threat Hunting.
-- 📊 **SIEM Technologies:** Splunk, Microsoft Sentinel, Elastic Security (ELK Stack), Log Analysis.
+- 🛡️ **SOC Analysis & Threat Hunting:** Security Event Investigation, MITRE ATT&CK, Threat Detection, Proactive Threat Hunting.
+- 🔴 **Offensive Security:** Advanced Penetration Testing, Web & API Exploitation, Active Directory Security Assessment, Vulnerability Research, Privilege Escalation.
+- 🔵 **Defensive Security:** Threat Detection & Analysis, Security Monitoring, Incident Response, Detection Engineering, Threat Intelligence.
 - ☁️ **Cloud Security:** AWS Security, Microsoft Azure Security, Cloud Infrastructure Protection.
 - ⚙️ **DevSecOps:** Secure CI/CD Pipelines, Security Automation, Container Security, SAST & DAST.
 - 🔬 **Digital Forensics:** Evidence Collection, Memory Forensics, Disk Forensics, Incident Investigation.
