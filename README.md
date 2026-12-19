@@ -196,10 +196,11 @@ My technical skill set combines software engineering, application security, offe
 
 | Project | Description | Technologies |
 |---|---|---|
-| Secure Web Application | Secure full-stack application | React, Node.js, SQL |
-| Penetration Testing Lab | Authorized security testing lab | Kali Linux, Burp Suite |
-| SOC Monitoring Lab | Security monitoring and log analysis | SIEM, Linux |
-| Network Analysis | Network traffic investigation | Wireshark, TCP/IP |
+| [Full-Stack Web Application](https://github.com/RKS-Lab-Dev/fullstack-web-application) | Full-stack application development with a focus on functionality, architecture, and security. | React, Node.js, SQL |
+| [Penetration Testing Lab](https://github.com/RKS-Lab-Dev/penetration-testing-lab) | Hands-on lab focused on web application security, internal network assessment, and vulnerability testing. | Kali Linux, Burp Suite, Nmap |
+| [SOC Monitoring Lab](https://github.com/RKS-Lab-Dev/soc-monitoring-lab) | Security monitoring, log analysis, threat detection, and incident investigation. | SIEM, Linux, Wireshark |
+| [Embedded Systems Project](https://github.com/RKS-Lab-Dev/embedded-systems-project) | Embedded systems development, firmware programming, and hardware-software integration. | C, C++, Microcontrollers |
+| [Python Data Analysis](https://github.com/RKS-Lab-Dev/python-data-analysis) | Python-based data processing, analysis, visualization, and automation. | Python, Pandas, NumPy, Matplotlib |
 
 ---
 
