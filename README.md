@@ -71,7 +71,7 @@ My technical skill set combines software engineering, application security, offe
 ### 💻 1. Full-Stack Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,java,cs,c,cpp,mysql,mongodb,postgresql" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,java,cs,mysql,mongodb,postgresql" />
 </p>
 
 
@@ -85,6 +85,10 @@ My technical skill set combines software engineering, application security, offe
 ---
 
 ### 🔧 2. Embedded Systems & Firmware Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp" />
+</p>
 
 | **Category** | **Skills & Technologies** |
 |---|---|
