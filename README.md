@@ -194,6 +194,16 @@ My technical skill set combines software engineering, application security, offe
 
 ### 📚 Technology Proficiency Levels
 
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f4da.png" width="48" height="48" alt="Knowledge"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f393.png" width="48" height="48" alt="Expertise"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f4bb.png" width="48" height="48" alt="Technical Skills"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f4c8.png" width="48" height="48" alt="Progression"/>
+</p>
+
 | **Level** | **Description** |
 |---|---|
 | 🟢 **Level 3 – Advanced** | Strong technical knowledge, independent implementation, troubleshooting and problem-solving. |
