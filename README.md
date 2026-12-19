@@ -100,6 +100,18 @@ My technical skill set combines software engineering, application security, offe
 
 ### 📊 3. Data Analysis & Scientific Computing with Python
 
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="60" height="60" alt="Python" title="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="60" height="60" alt="NumPy" title="NumPy"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="60" height="60" alt="Pandas" title="Pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="60" height="60" alt="Matplotlib" title="Matplotlib"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/seaborn/seaborn-original.svg" width="60" height="60" alt="Seaborn" title="Seaborn"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" width="60" height="60" alt="MATLAB" title="MATLAB"/>
+</p>
+
+<!-- Operating Systems & Development Tools -->
+
+
 | **Category** | **Skills & Technologies** |
 |---|---|
 | **Data Manipulation** | Pandas, DataFrames, Data Cleaning, Data Transformation |
