@@ -124,6 +124,17 @@ My technical skill set combines software engineering, application security, offe
 
 ### 🔴 4. Offensive Security – Penetration Testing
 
+ <p align="center">
+    <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f3af.png" width="48" height="48" alt="Target"/>
+    &nbsp;&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/2694.png" width="48" height="48" alt="Crossed Swords"/>
+    &nbsp;&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f41e.png" width="48" height="48" alt="Bug"/>
+    &nbsp;&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f534.png" width="48" height="48" alt="Red Circle"/>
+ </p>
+
+
 | Category | Skills & Technologies |
 |---|---|
 | **Core Areas** | Web Application Penetration Testing, API Security Assessment, Vulnerability Assessment, OWASP Top 10 |
@@ -134,6 +145,16 @@ My technical skill set combines software engineering, application security, offe
 ---
 
 ### 🔵 5. Defensive Security – Blue Team & SOC Operations
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f6e1.png" width="48" height="48" alt="Shield"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f4e1.png" width="48" height="48" alt="Satellite Antenna"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f441.png" width="48" height="48" alt="Eye"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f535.png" width="48" height="48" alt="Blue Circle"/>
+</p>
 
 | Category | Skills & Technologies |
 |---|---|
@@ -147,6 +168,16 @@ My technical skill set combines software engineering, application security, offe
 ---
 
 ### 🛡️ 6. DevOps, Infrastructure & Secure Engineering
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/2699.png" width="48" height="48" alt="Automation"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/2601.png" width="48" height="48" alt="Cloud"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f6e1.png" width="48" height="48" alt="Security"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f680.png" width="48" height="48" alt="Deployment"/>
+</p>
 
 | **Category** | **Skills & Technologies** |
 |---|---|
