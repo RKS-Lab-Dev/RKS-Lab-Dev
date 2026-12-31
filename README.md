@@ -251,13 +251,17 @@ My technical skill set combines software engineering, application security, offe
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
+| **Project** | **Description** | **Technologies** |
 |---|---|---|
-| [Full-Stack Web Application](https://github.com/RKS-Lab-Dev/fullstack-web-application) | Full-stack application development with a focus on functionality, architecture, and security. | React, Node.js, SQL |
-| [Penetration Testing Lab](https://github.com/RKS-Lab-Dev/penetration-testing-lab) | Hands-on lab focused on web application security, internal network assessment, and vulnerability testing. | Kali Linux, Burp Suite, Nmap |
-| [SOC Monitoring Lab](https://github.com/RKS-Lab-Dev/soc-monitoring-lab) | Security monitoring, log analysis, threat detection, and incident investigation. | SIEM, Linux, Wireshark |
-| [Embedded Systems Project](https://github.com/RKS-Lab-Dev/embedded-systems-project) | Embedded systems development, firmware programming, and hardware-software integration. | C, C++, Microcontrollers |
-| [Python Data Analysis](https://github.com/RKS-Lab-Dev/python-data-analysis) | Python-based data processing, analysis, visualization, and automation. | Python, Pandas, NumPy, Matplotlib |
+| [🔐 Active Directory Security Lab](https://github.com/RKS-Lab-Dev/01-Active-Directory-Security-Lab) | Implementation and security configuration of an enterprise-style Active Directory environment. | Windows Server · Active Directory · PowerShell · Group Policy |
+| [🌐 Internal Network Security Assessment](https://github.com/RKS-Lab-Dev/02-Internal-Network-Security-Assessment) | Internal network assessment covering discovery, security analysis, findings, and recommendations. | Network Security · Kali Linux · Nmap · Security Assessment |
+| [🛡️ Enterprise SOC Monitoring Lab](https://github.com/RKS-Lab-Dev/03-Enterprise-SOC-Monitoring-Lab) | Endpoint monitoring, vulnerability analysis, CIS compliance assessment, and security event investigation. | Wazuh · SIEM · Ubuntu Server · Windows 11 · CIS Benchmark |
+| [💻 CyberLab – Full-Stack Cybersecurity Management Platform](https://github.com/RKS-Lab-Dev/fullstack-web-application) | A full-stack cybersecurity management platform designed to centralize, organize, and manage cybersecurity-related information through an integrated web dashboard. | Full-Stack Development · Cybersecurity · Web Dashboard · Database Management |
+| [🔎 Penetration Testing Lab](https://github.com/RKS-Lab-Dev/penetration-testing-lab) | Practical lab exploring penetration testing methodologies, vulnerability assessment, and security analysis. | Kali Linux · Penetration Testing · Network Security |
+| [⚙️ Embedded Systems Project](https://github.com/RKS-Lab-Dev/embedded-systems-project) | Development of an embedded systems project involving hardware and software integration. | Embedded Systems · Programming · Hardware Integration |
+| [🐍 Python Data Analysis](https://github.com/RKS-Lab-Dev/python-data-analysis) | Data analysis using Python to explore datasets, extract insights, and present findings. | Python · Data Analysis · Data Visualization |
+
+*Hands-on projects demonstrating practical skills across cybersecurity, software development, embedded systems, and data analysis.*
 
 ---
 
